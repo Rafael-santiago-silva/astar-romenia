@@ -1,9 +1,10 @@
-# -- coding: utf-8 --
+# -*- coding: utf-8 -*-
 # fase5_busca.py — Fase 5: o laço while que repete a expansão até chegar.
 # Rode com: python fase5_busca.py
 
 # ----- PASSO 1: importar os dados -----
 from mapa import mapa_romenia, heuristica_bucareste
+
 
 # ----- PASSO 2: a função de busca A* -----
 def busca_a_estrela(inicio, objetivo):
@@ -34,8 +35,9 @@ def busca_a_estrela(inicio, objetivo):
 
     return None, float('inf')
 
+
 # ----- PASSO 3: chamar a função e mostrar o resultado -----
 caminho, custo = busca_a_estrela('Arad', 'Bucharest')
 print('Caminho:', ' -> '.join(caminho))
-print('Custo :', custo, 'km')
+print('Custo  :', custo, 'km')
 print('Passos :', len(caminho) - 1, 'estradas')
