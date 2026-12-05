@@ -1,9 +1,10 @@
-# -- coding: utf-8 --
+# -*- coding: utf-8 -*-
 # fase4_expandir.py — Fase 4: transformar a expansão em função e repetir à mão.
 # Rode com: python fase4_expandir.py
 
 # ----- PASSO 1: importar os dados -----
 from mapa import mapa_romenia, heuristica_bucareste
+
 
 # ----- PASSO 2: função que mostra a fronteira de forma resumida -----
 def mostrar_fronteira(fronteira):
@@ -11,7 +12,7 @@ def mostrar_fronteira(fronteira):
     partes = []
     for f, g, cidade, caminho in fronteira:
         partes.append(f'{cidade}(f={f})')
-    print('   fronteira:', ', '.join(partes))
+    print('  fronteira:', ', '.join(partes))
 
 
 # ----- PASSO 3: função que expande um nó -----
@@ -42,5 +43,5 @@ for rodada in [1, 2, 3]:
     print(f'Rodada {rodada}: expandindo {cidade} (f={no[0]}, g={no[1]})')
     fronteira = fronteira + expandir(no, explorados)
     mostrar_fronteira(fronteira)
-    print('   explorados:', sorted(explorados))
+    print('  explorados:', sorted(explorados))
     print()
