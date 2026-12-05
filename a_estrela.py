@@ -1,14 +1,15 @@
-# -- coding: utf-8 --
+# -*- coding: utf-8 -*-
 # a_estrela.py — Fase 6: o programa completo da busca A*.
 # Rode com: python a_estrela.py
 #
 # f(n) = g(n) + h(n)
-#   g(n): km já percorridos desde a origem até n (custo real)
-#   h(n): km em linha reta de n até Bucareste (estimativa, heurística)
-#   f(n): estimativa do custo total do caminho que passa por n
+# g(n): km já percorridos desde a origem até n (custo real)
+# h(n): km em linha reta de n até Bucareste (estimativa, heurística)
+# f(n): estimativa do custo total do caminho que passa por n
 
 # ----- PASSO 1: importar os dados -----
 from mapa import mapa_romenia, heuristica_bucareste
+
 
 # ----- PASSO 2: funções de apoio para imprimir -----
 def resumo_fronteira(fronteira):
@@ -55,7 +56,7 @@ def busca_a_estrela(inicio, objetivo, grafo, heuristica, mostrar=True):
 
         if mostrar:
             fronteira.sort(key=lambda no: no[0])
-            print('   fronteira:', resumo_fronteira(fronteira))
+            print('  fronteira:', resumo_fronteira(fronteira))
 
     return None, float('inf')
 
