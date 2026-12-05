@@ -126,7 +126,7 @@ python desafios.py
 
 ## Referência
 
-RUSSELL, S.; NORVIG, P. **Inteligência Artificial**. 3. ed. Rio de Janeiro: Elsevier, 2013. Capítulo 3: Resolução de problemas por meio de busca (seções 3.1, 3.3 e 3.5.2; Figuras 3.2, 3.22 e 3.24).
+PDF do professor Arnaldo, Ajuda entre os alunos do curso, videos de referência no youtube de como criar um readme bonito. 
 
 ## Autor
 
